@@ -166,7 +166,7 @@ export default {
           "type": "list",
           "items": [
             "<strong>Uygulama içinden:</strong> ŞansLab'ı açın, <strong>Ayarlar → Hesap → Hesabımı sil</strong> adımlarını izleyin ve işlemi onaylayın.",
-            "<strong>Uygulamaya erişiminiz yoksa:</strong> Hesabınızda kullandığınız e-posta adresinden <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a> adresine \"ŞansLab hesap silme talebi\" konulu bir e-posta gönderin. Kimliğinizi doğruladıktan sonra hesabınızı sileriz."
+            "<strong>Uygulamaya erişiminiz yoksa:</strong> Hesabınızda kullandığınız e-posta adresinden <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a> adresine \"ŞansLab hesap silme talebi\" konulu bir e-posta gönderin. Kimliğinizi doğruladıktan sonra hesabınızı sileriz."
           ]
         },
         {
@@ -187,7 +187,7 @@ export default {
         {
           "type": "list",
           "items": [
-            "<strong>Hesabı silmeden veri silme:</strong> Hesabınızı korurken yalnızca bulutta saklanan kupon geçmişinizin/favorilerinizin ya da analitik ve abonelik doğrulama kayıtlarınızla ilişkili tanımlayıcıların silinmesini <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a> adresinden talep edebilirsiniz.",
+            "<strong>Hesabı silmeden veri silme:</strong> Hesabınızı korurken yalnızca bulutta saklanan kupon geçmişinizin/favorilerinizin ya da analitik ve abonelik doğrulama kayıtlarınızla ilişkili tanımlayıcıların silinmesini <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a> adresinden talep edebilirsiniz.",
             "<strong>Yerel veriler:</strong> Uygulamayı kaldırdığınızda cihazdaki tüm yerel veriler silinir.",
             "<strong>Reklam tanımlayıcısı:</strong> iOS: Ayarlar → Gizlilik ve Güvenlik → Takip; Android: Ayarlar → Google → Reklamlar üzerinden tanımlayıcıyı sıfırlayabilir veya silebilirsiniz.",
             "<strong>Önemli:</strong> Hesabınızı veya Uygulamayı silmek Premium aboneliğinizi iptal etmez. Aboneliği App Store veya Google Play hesabınızın abonelik ayarlarından (Google Play → Ödemeler ve abonelikler) iptal etmeniz gerekir."
@@ -231,7 +231,7 @@ export default {
       "blocks": [
         {
           "type": "p",
-          "html": "Sorularınız ve talepleriniz için: <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a> — Odit Teknoloji ve İletişim Hizmetleri Ticaret A.Ş., İstanbul, Türkiye."
+          "html": "Sorularınız ve talepleriniz için: <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a> — Odit Teknoloji ve İletişim Hizmetleri Ticaret A.Ş., İstanbul, Türkiye."
         }
       ]
     }

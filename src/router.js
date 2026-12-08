@@ -5,7 +5,7 @@ import { gameById } from './data/games'
 const gameGuard = (to) => (gameById(to.params.gameId) ? true : { name: 'home' })
 
 const routes = [
-  // Web sitesi — Figma "Ana sayfa — sanslab.oditteknoloji.com" (19:4537)
+  // Web sitesi — Figma "Ana sayfa — sanslab.best" (19:4537)
   {
     path: '/',
     name: 'landing',

@@ -2,7 +2,7 @@
 
 Figma: [ŞansLab — Mobil Arayüz](https://www.figma.com/design/cKFcGjAXR2i713jyIeuiwZ/)
 
-- **Web sitesi** (`/`): "Ana sayfa — sanslab.oditteknoloji.com" (node `19:4537`) — masaüstü 1440 (`16:2370`) ve mobil 390 (`17:3369`).
+- **Web sitesi** (`/`): "Ana sayfa — sanslab.best" (node `19:4537`) — masaüstü 1440 (`16:2370`) ve mobil 390 (`17:3369`).
 - **Uygulama / canlı demo** (`/uygulama`): "📱 Ekranlar — Koyu" sayfasındaki 16 ekran + "🧩 Bileşenler".
 
 ## Gereksinimler

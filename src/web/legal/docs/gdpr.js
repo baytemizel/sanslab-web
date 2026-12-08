@@ -15,7 +15,7 @@ export default {
       "blocks": [
         {
           "type": "p",
-          "html": "The data controller is Odit Teknoloji ve İletişim Hizmetleri Ticaret A.Ş., Istanbul, Türkiye. Contact: <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a>. The Company has not appointed a Data Protection Officer, as it is not required to do so under Article 37 GDPR."
+          "html": "The data controller is Odit Teknoloji ve İletişim Hizmetleri Ticaret A.Ş., Istanbul, Türkiye. Contact: <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a>. The Company has not appointed a Data Protection Officer, as it is not required to do so under Article 37 GDPR."
         }
       ]
     },
@@ -71,7 +71,7 @@ export default {
       "blocks": [
         {
           "type": "p",
-          "html": "Our processors store data primarily in the United States. Transfers are safeguarded by the EU–U.S. Data Privacy Framework (where the recipient is certified) and/or the European Commission's Standard Contractual Clauses, together with supplementary measures where appropriate. Copies of the relevant safeguards can be requested via <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a>."
+          "html": "Our processors store data primarily in the United States. Transfers are safeguarded by the EU–U.S. Data Privacy Framework (where the recipient is certified) and/or the European Commission's Standard Contractual Clauses, together with supplementary measures where appropriate. Copies of the relevant safeguards can be requested via <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a>."
         }
       ]
     },
@@ -104,7 +104,7 @@ export default {
         },
         {
           "type": "p",
-          "html": "To exercise these rights, contact <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a>. We respond within one month, extendable by two further months for complex requests. If you have not signed in, we hold no account data, so we may ask you to provide technical identifiers (e.g. your advertising ID) to locate records linked to your device."
+          "html": "To exercise these rights, contact <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a>. We respond within one month, extendable by two further months for complex requests. If you have not signed in, we hold no account data, so we may ask you to provide technical identifiers (e.g. your advertising ID) to locate records linked to your device."
         }
       ]
     },
@@ -134,7 +134,7 @@ export default {
       "blocks": [
         {
           "type": "p",
-          "html": "You can delete your account in the App via <strong>Settings → Account → Delete my account</strong>, or by e-mailing <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a> from the address used for your account; your name, e-mail address, user IDs and cloud-stored ticket history and favorites are deleted within 30 days. Subscription records are kept for statutory periods. You may also request deletion of only your cloud data or of identifiers linked to analytics and subscription verification without deleting your account. Uninstalling the App deletes all locally stored data. Deleting your account or the App does not cancel an active subscription; cancel it via your App Store or Google Play settings. Full details: <a href=\"/en/privacy#account-and-data-deletion\">Privacy Policy, Section 7</a>."
+          "html": "You can delete your account in the App via <strong>Settings → Account → Delete my account</strong>, or by e-mailing <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a> from the address used for your account; your name, e-mail address, user IDs and cloud-stored ticket history and favorites are deleted within 30 days. Subscription records are kept for statutory periods. You may also request deletion of only your cloud data or of identifiers linked to analytics and subscription verification without deleting your account. Uninstalling the App deletes all locally stored data. Deleting your account or the App does not cancel an active subscription; cancel it via your App Store or Google Play settings. Full details: <a href=\"/en/privacy#account-and-data-deletion\">Privacy Policy, Section 7</a>."
         }
       ]
     },
@@ -144,7 +144,7 @@ export default {
       "blocks": [
         {
           "type": "p",
-          "html": "Material updates to this notice will be published in the App and/or on our website. Questions and requests: <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a> — Odit Teknoloji ve İletişim Hizmetleri Ticaret A.Ş., Istanbul, Türkiye."
+          "html": "Material updates to this notice will be published in the App and/or on our website. Questions and requests: <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a> — Odit Teknoloji ve İletişim Hizmetleri Ticaret A.Ş., Istanbul, Türkiye."
         }
       ]
     }

@@ -1,5 +1,5 @@
 <script setup>
-// Figma: "Ana sayfa — sanslab.oditteknoloji.com" (19:4537)
+// Figma: "Ana sayfa — sanslab.best" (19:4537)
 // Masaüstü 16:2370 (1440) · Mobil 17:3369 (390)
 import WebNav from './components/WebNav.vue'
 import WebFooter from './components/WebFooter.vue'

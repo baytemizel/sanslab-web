@@ -166,7 +166,7 @@ export default {
           "type": "list",
           "items": [
             "<strong>In the app:</strong> open ŞansLab, go to <strong>Settings → Account → Delete my account</strong> and confirm.",
-            "<strong>If you cannot access the app:</strong> send an e-mail with the subject \"ŞansLab account deletion request\" to <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a> from the e-mail address used for your account. We will delete your account after verifying your identity."
+            "<strong>If you cannot access the app:</strong> send an e-mail with the subject \"ŞansLab account deletion request\" to <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a> from the e-mail address used for your account. We will delete your account after verifying your identity."
           ]
         },
         {
@@ -187,7 +187,7 @@ export default {
         {
           "type": "list",
           "items": [
-            "<strong>Deleting data without deleting your account:</strong> you can keep your account and request deletion of only the ticket history/favorites stored in the cloud, or of the identifiers linked to your analytics and subscription-verification records, by contacting <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a>.",
+            "<strong>Deleting data without deleting your account:</strong> you can keep your account and request deletion of only the ticket history/favorites stored in the cloud, or of the identifiers linked to your analytics and subscription-verification records, by contacting <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a>.",
             "<strong>Local data:</strong> uninstalling the App removes all local data from your device.",
             "<strong>Advertising identifier:</strong> iOS: Settings → Privacy &amp; Security → Tracking; Android: Settings → Google → Ads — you can reset or delete the identifier.",
             "<strong>Important:</strong> deleting your account or the App does not cancel a Premium subscription. Cancel it from your App Store or Google Play subscription settings (Google Play → Payments &amp; subscriptions)."
@@ -231,7 +231,7 @@ export default {
       "blocks": [
         {
           "type": "p",
-          "html": "For questions and requests: <a href=\"mailto:support@oditteknoloji.com\">support@oditteknoloji.com</a> — Odit Teknoloji ve İletişim Hizmetleri Ticaret A.Ş., Istanbul, Türkiye."
+          "html": "For questions and requests: <a href=\"mailto:support@odit-teknoloji.com\">support@odit-teknoloji.com</a> — Odit Teknoloji ve İletişim Hizmetleri Ticaret A.Ş., Istanbul, Türkiye."
         }
       ]
     }

@@ -1,4 +1,4 @@
-// Web sitesi metinleri — Türkçe (Figma "Ana sayfa — sanslab.oditteknoloji.com")
+// Web sitesi metinleri — Türkçe (Figma "Ana sayfa — sanslab.best")
 export default {
   lang: { name: 'Türkçe', label: 'Dil seçimi' },
   nav: {

@@ -12,7 +12,7 @@ export const DEMO_ROUTE = { name: 'home' }
 
 // Destek adresi (yasal metinlerde de bu adres kullanılır)
 export const CONTACT = {
-  email: 'support@oditteknoloji.com',
+  email: 'support@odit-teknoloji.com',
 }
 
 // Yasal sayfa bağlantıları dile göre i18n/*.js → footer.links içinde
